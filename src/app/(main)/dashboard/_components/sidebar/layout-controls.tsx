@@ -48,7 +48,7 @@ export function LayoutControls(props: LayoutControlsProps) {
   return (
     <Popover>
       <PopoverTrigger asChild>
-        <Button size="icon">
+        <Button size="icon" variant="secondary">
           <Settings />
         </Button>
       </PopoverTrigger>
